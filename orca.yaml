@@ -1,0 +1,10 @@
+# Orca workspace configuration for svg153/mercadona-cli.
+# Python; pyproject.toml (click, requests) instalado en editable en venv local.
+scripts:
+  setup: 'python -m venv .venv && .venv\Scripts\python -m pip install -e .'
+  archive: 'echo Workspace archived'
+setupAgentStartupPolicy: wait-for-setup
+defaultTabs:
+  - title: Agent
+  - title: Git status
+    command: git status --short
